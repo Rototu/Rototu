@@ -10,7 +10,7 @@ Through the past few years I've been trying out other programming languages as w
 
 ## 😎 Some facts about me
 
-🌱 I’m currently working for: [NLPatent](https://www.nlpatent.com/)  
+🌱 I’m currently working for: [Clerq](https://clerq-ip.com)   
 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/emanuel-farauanu/)  
 
 
