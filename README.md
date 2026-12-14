@@ -1,16 +1,23 @@
-## :octocat: About me
+# Emanuel
 
-### Hi there!
+I'm a full-stack engineer in London. I build LLM products and the guardrails that let coding agents work on them safely.
 
-I am Emanuel, a full stack typescript engineer, constantly on the lookout for mentally challenging coding opportunities.
+At [Clerq](https://clerq-ip.com) I co-lead our agentic workflows platform. That means LLM pipelines that search, read and compare patents, plus the app that turns their output into reports patent attorneys rely on.
 
-Most of my programming experience consists of building full-stack **Next.js** / **Node.js** apps in **TypeScript**. Currently also working with and **Python** on the BE side (Django, AWS lambdas, etc.). 
+What I work with:
 
-Through the past few years I've been trying out other programming languages as well, such as **C++**, **Haskell**, **OCaml**, **Scala**, **Kotlin**, **Java**, and **Elm**.
+- TypeScript, Next.js, React, tRPC, TanStack Query, pnpm monorepos
+- Python, Django, AWS Lambda and Step Functions, Postgres, OpenSearch
+- AWS Bedrock, structured output, evals, Langfuse tracing
+- AWS, Terraform, GitHub Actions, Datadog, Sentry
 
-## 😎 Some facts about me
+I write most of my code with coding agents now, so I focus on the shape of each change and how it gets verified. I keep PRs small and stacked. Team conventions go into lint rules and codemods, and docs tell an agent where things live and what not to touch.
 
-🌱 I’m currently working for: [Clerq](https://clerq-ip.com)   
-📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/emanuel-farauanu/)  
+Side projects:
 
+- [jp-ongaku](https://github.com/Rototu/jp-ongaku): for learning Japanese through songs, with timed lyrics, furigana and spaced-repetition cards synced to the video
+- [spotify-to-slack](https://github.com/Rototu/spotify-to-slack): sets my Slack status to whatever I'm playing on Spotify
 
+I studied Computer Science and Philosophy at Oxford (First-Class) and took first place at the Romanian National Physics Olympiad.
+
+You can find me on [LinkedIn](https://www.linkedin.com/in/emanuel-farauanu/).
