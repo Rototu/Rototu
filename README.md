@@ -20,4 +20,4 @@ Side projects:
 
 I studied Computer Science and Philosophy at Oxford (First-Class) and took first place at the Romanian National Physics Olympiad.
 
-You can find me on [LinkedIn](https://www.linkedin.com/in/emanuel-farauanu/).
+You can find me on [LinkedIn](https://www.linkedin.com/in/emanuel-farauanu/) or read my [CV](./Emanuel-Farauanu-CV.pdf).
